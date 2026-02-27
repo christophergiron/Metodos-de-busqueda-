@@ -1,0 +1,14 @@
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\bin\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.exe
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\bin\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.deps.json
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\bin\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.runtimeconfig.json
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\bin\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.dll
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\bin\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.pdb
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\obj\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\obj\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.AssemblyInfoInputs.cache
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\obj\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.AssemblyInfo.cs
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\obj\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.csproj.CoreCompileInputs.cache
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\obj\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.dll
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\obj\Debug\net10.0\refint\Tarea #2 metodos de busqueda programacion III.dll
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\obj\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.pdb
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\obj\Debug\net10.0\Tarea #2 metodos de busqueda programacion III.genruntimeconfig.cache
+C:\Users\chris\source\repos\Tarea #2 metodos de busqueda programacion III\obj\Debug\net10.0\ref\Tarea #2 metodos de busqueda programacion III.dll
